@@ -1,0 +1,13 @@
+.navbar {
+  background-color: #343a40;
+  padding: 10px 20px;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  margin-right: 15px;
+}
+
+.navbar .nav-link:hover {
+  color: #adb5bd !important;
+}
