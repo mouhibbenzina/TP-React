@@ -1,0 +1,21 @@
+﻿# TP React JS Â· ISET Zaghouan
+
+Ateliers et Ã©noncÃ©s de travaux pratiques React JS.
+
+## Contenu
+
+- `ateliers/`
+
+## Utilisation
+
+TÃ©lÃ©chargez le dÃ©pÃ´t (Code > Download ZIP) et consultez les ressources pour votre
+Ã©tude personnelle.
+
+## License
+
+**Personal use only** - tÃ©lÃ©chargement autorisÃ©, mais pas de copie, de
+redistribution ni de captures d'Ã©cran. Voir [LICENSE.md](LICENSE.md).
+
+---
+
+Fait partie de l'espace [ISET-ZAGHOUAN](https://github.com/mouhibbenzina/ISET-ZAGHOUAN) Â· ISET de Zaghouan, Tunisie.
